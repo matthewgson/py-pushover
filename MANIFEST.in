@@ -1,0 +1,7 @@
+include README.md
+include LICENSE
+include requirements.txt
+include example.py
+recursive-include pypushover *.py
+global-exclude __pycache__
+global-exclude *.py[co]

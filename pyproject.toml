@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-pushover"
+version = "0.1"
+description = "A simple Python package for sending Pushover notifications"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Matthew G. Son", email = "gsist156@gmail.com"}
+]
+maintainers = [
+    {name = "Matthew G. Son", email = "gsist156@gmail.com"}
+]
+keywords = ["pushover", "notifications", "push", "mobile", "api"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Communications",
+    "Topic :: Internet",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+    "requests>=2.25.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/matthewgson/py-pushover"
+Documentation = "https://github.com/matthewgson/py-pushover#readme"
+Repository = "https://github.com/matthewgson/py-pushover.git"
+"Bug Tracker" = "https://github.com/matthewgson/py-pushover/issues"
+Changelog = "https://github.com/matthewgson/py-pushover/blob/main/README.md#changelog"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pypushover*"]
+exclude = ["tests*"]
