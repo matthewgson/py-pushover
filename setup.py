@@ -8,7 +8,7 @@ setup(
     version="0.1",
     author="Matthew G. Son",
     author_email="gsist156@gmail.com",
-    description="A simple Python package for sending Pushover notifications",
+    description="A Python client for sending Pushover notifications",
     long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/matthewgson/py-pushover",

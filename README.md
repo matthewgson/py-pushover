@@ -5,9 +5,6 @@ A simple Python package for sending [Pushover](https://pushover.net/) notificati
 ## Installation
 
 ```bash
-# From PyPI (when published)
-pip install py-pushover
-
 # From GitHub
 pip install git+https://github.com/matthewgson/py-pushover.git
 
